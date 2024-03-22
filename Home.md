@@ -27,7 +27,6 @@ Could haves:
 * Regarding SQLAlchemy, when accessing a user object, also access matched user objects to make updating simpler.
 
 Potential issues to think about: (May be overthinking this)
-* Comparisons across the entire database if the database becomes very large.
 * Matches table holding information of every single match. Perhaps we can just exclude matches that are below a certain score.
 * If two users are accessing the database, how can we be sure that if an update to the database is made on one user, it'll show for the users? 
 * How often should the matching algorithm be run? At each instance a profile is made/updated? Or set times for updates?
