@@ -17,7 +17,8 @@ ISSUES:
 ### Sprint 3: Refactor Frontend and Continue Backend Dev **IN PROGRESS**
 Must haves:
 - Frontend set up to use vue.js and vuetify
-- Backend: Either set up chat logic or web scraping for crimson connection
+- Backend: Either set up chat logic:
+           - 
 - Email server set up, and prepared for deployment
 
 We are refactoring so we are not sure what we are going to complete so we are keeping stuff up in the air. 
