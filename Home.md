@@ -6,7 +6,9 @@ Our goal for this project is to build a social media type app for our fellow NMS
 
 ## Navigation
 [Installing and Running](wiki/Installing-and-Running)
+
 [Sprint Log](wiki/Sprint-Log)
+
 [User Stories](wiki/User-Stories)
 
 ## Contributors
