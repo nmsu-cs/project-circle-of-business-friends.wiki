@@ -64,6 +64,33 @@ pip install -r requirements.txt
 ## Running: 
 #### Ensure you have activated your virtual environment (see [here](#create-a-virtual-environment)).
 
+### To fully test the application, we recommend that you generate users into the database before proceeding.
+To do so, use the following commands (Assuming you are currently in the 'project-circle-of-business-friends' directory)
+
+- Windows:
+     ```bash
+     cd backend
+     ```
+     ```bash
+     python generateUsers.py
+     ```
+     ```bash
+     cd ..
+     ```
+
+- Mac/Unix:
+     ```bash
+     cd backend
+     ```
+     ```bash
+     python3 generateUsers.py
+     ```
+     ```bash
+     cd ..
+     ```
+
+### Finally, to start the application:
+
 -  Windows:
       ```bash
       .\scripts\windowsRunBat.bat
