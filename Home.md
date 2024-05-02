@@ -4,6 +4,11 @@ Our goal for this project is to build a social media type app for our fellow NMS
 
 ![Frontpage](https://github.com/nmsu-cs/project-circle-of-business-friends/blob/main/docs/frontPage.png)
 
+## Navigation
+[Installing and Running](wiki/Installing-and-Running)
+[Sprint Log](wiki/Sprint-Log)
+[User Stories](wiki/User-Stories)
+
 ## Contributors
 
 <table>
