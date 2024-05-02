@@ -56,11 +56,15 @@
 ISSUES:
 * Could not establish email authentication, SMTP server issues, and Google authentication hoops to jump through
 
-### Sprint 3: Refactor Frontend and Continue Backend Dev **IN PROGRESS**
-Must haves:
-- Frontend set up to use vue.js and vuetify
-- Backend: Either set up chat logic:
-           - 
-- Email server set up, and prepared for deployment
+### Sprint 3: Refactor Frontend and Continue Backend Dev **FINISHED**
+* Frontend framework found and set up
+* Sign Up established and backend connection
+* Progress on email authentication, web scraper, and chat logic
+ISSUES:
+* Flask session info not persisting
+* Other issues
 
-We are refactoring so we are not sure what we are going to complete so we are keeping stuff up in the air. 
+### Sprint 4: Finish Frontend, Email Auth, and Web Scraper **FINISHED**
+* Email authentication finished
+* Web scraper finished
+* Routes established and backend connection for signup
