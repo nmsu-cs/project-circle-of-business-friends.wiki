@@ -1,3 +1,5 @@
+[Back to Home](wiki/Home)
+
 ## Installation:
 
 ### Install Node.js
