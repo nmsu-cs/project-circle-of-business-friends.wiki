@@ -7,11 +7,13 @@ Our goal for this project is to build a social media type app for our fellow NMS
 ## Navigation
 [Installing and Running](wiki/Installing-and-Running)
 
+[Nonfunctional Requirements](wiki/Nonfunctional-Requirements)
+
+[Problem Statement](wiki/Problem-Statement)
+
 [Sprint Log](wiki/Sprint-Log)
 
 [User Stories](wiki/User-Stories)
-
-[Nonfunctional Requirements](wiki/Nonfunctional-Requirements)
 
 [Verification and Validation](wiki/Verification-and-Validation)
 
