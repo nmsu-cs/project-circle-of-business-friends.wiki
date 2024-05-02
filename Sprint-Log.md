@@ -11,8 +11,8 @@ ISSUES:
 * Could not establish email authentication, SMTP server issues, and Google authentication hoops to jump through
 
 ### Sprint 3: Refactor Frontend and Continue Backend Dev **FINISHED**
-* Frontend framework found and set up
-* Sign Up established and backend connection
+* Frontend framework found and set up (Vuetify 3)
+* Sign Up page/route established and backend connection via Axios and CORS.
 * Progress on email authentication, web scraper, and chat logic
 ISSUES:
 * Flask session info not persisting
@@ -21,7 +21,7 @@ ISSUES:
 ### Sprint 4: Finish Frontend, Email Auth, and Web Scraper **FINISHED**
 * Email authentication finished
 * Web scraper finished
-* Routes established and test pages for email auth and web scraper(events)
+* Routes established for all relevant pages(signup, login, profile, matches, user portal) and test pages for email auth(signup) and web scraper(events).
 ISSUES:
 * Host server issues with socketIO
 
