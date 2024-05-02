@@ -1,4 +1,4 @@
-[Back to Home](wiki/Home)
+[Back to Home](wiki/)
 
 ## Installation:
 
