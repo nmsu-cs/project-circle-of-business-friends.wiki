@@ -11,6 +11,8 @@ Our goal for this project is to build a social media type app for our fellow NMS
 
 [User Stories](wiki/User-Stories)
 
+[Nonfunctional Requirements](wiki/Nonfunctional-Requirements)
+
 ## Contributors
 
 <table>
