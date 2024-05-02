@@ -10,11 +10,11 @@ We also want to implement the ability to chat with other users they are matched 
 
 For providing events, Crimson Connection did not have an API that we could access so we opted for scraping the actual html and providing the link to the actual page. We would provide the general info for view in the app, and the option to visit the event itself hosted on Crimson Connection. For future implementation, if Crimson Connection had more events, we would have to come up with a way to analyze the content, and identify it as a vector which we would compare to a user and their matches to provide relevant events for the user.
 
-###END USER PROFILE:
+### END USER PROFILE:
 The end user profile should be able to log in or sign up. Edit their profile which would intern update matched users that they could interact with (either via built in chat, or establish connection via social media). They would also be able to see events that are happening on campus and the ability to access those events from Crimson Connection.
 
-###VALUE PROPOSITION:
+### VALUE PROPOSITION:
 This product will provide a facilitated way to meet new people, and boost event attendance by providing exposure.
 
-###PRODUCT CORE:
+### PRODUCT CORE:
 The things that this product will do the best is use mathematics to create a pool of people to interact with by filtering out extremes of people. It will also generate more exposure and boost usage of Crimson Connection, making it act as a post board of activities.
