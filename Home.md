@@ -13,6 +13,8 @@ Our goal for this project is to build a social media type app for our fellow NMS
 
 [Nonfunctional Requirements](wiki/Nonfunctional-Requirements)
 
+[Verification and Validation](wiki/Verification-and-Validation)
+
 ## Contributors
 
 <table>
