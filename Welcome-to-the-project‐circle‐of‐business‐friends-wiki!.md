@@ -1,5 +1,3 @@
-# Welcome to the project-circle-of-business-friends wiki!
-
 ## Project name: NMSUandMe (social media website)
 
 Our goal for this project is to build a social media type app for our fellow NMSU students. We know how difficult it can be to make friends in college, especially as a new student or someone who would consider themselves introverted. Our goal was/is (This is still a work in progress!) to have a site where an NMSU student could match with and talk to other NMSU students with similar interests. We also want to encourage students to engage in the various events around campus, so it was important to us to include an events page, where a student could see upcoming events on campus.
