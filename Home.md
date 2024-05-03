@@ -7,6 +7,8 @@ Our goal for this project is to build a social media type app for our fellow NMS
 ## Navigation
 [Installing and Running](wiki/Installing-and-Running)
 
+[Domain Diagram](wiki/Domain-Diagram)
+
 [Nonfunctional Requirements](wiki/Nonfunctional-Requirements)
 
 [Problem Statement](wiki/Problem-Statement)
